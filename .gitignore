@@ -1,0 +1,47 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Log & temp files
+*.log
+*.tmp
+
+# IntelliJ / Android Studio project files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keystore files (jangan pernah commit)
+*.jks
+*.keystore
+
+# Google Services (Firebase, dll) → sebaiknya jangan dipush
+google-services.json
+GoogleService-Info.plist
+
+# Android Profiling
+captures/
+
+# External native build
+.externalNativeBuild/
+
+# Generated files
+gen/
+out/
+
+# Misc
+.DS_Store
+Thumbs.db
